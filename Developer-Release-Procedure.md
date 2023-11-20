@@ -18,6 +18,6 @@ Edit the pom version to match the new release version. (e.g. Change 1.4.0-SNASHO
 
 Under "Choose a Tag", type in the new release version and select 'Create a new Tag':
 
-![Create a New Tag](https://github.com/OHSUCMP/coach/blob/master/images/create-a-new-tag.png)
+![Create a New Tag](https://github.com/OHSUCMP/coach/blob/master/images/create-a-new-tag.png | width=50)
 
 
