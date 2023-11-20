@@ -1,4 +1,4 @@
-# Current Candidate Version 1.4.0 - REDCap Integration, Resources Tab
+# Candidate Version 1.4.0 - REDCap Integration, Resources Tab
 
 ### Summary of Changes
 * Implements REDCap workflow for consent and randomization
