@@ -15,7 +15,7 @@ Make any necessary changes to application.properties at /usr/local/public-coach/
 sudo systemctl restart coach-docker
 ```
 
-Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) document. The new candidate version should follow [semantic versioning principles](https://semver.org/) and should go at the top of the page. Add testing instructions for the sandbox and other environments. Let the team know the sandbox is ready for testing. If bugs are found, repeat this step with new commits to master.
+Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) document. The new candidate version should follow [semantic versioning principles](https://semver.org/) and should go at the top of the page. Add testing instructions for the sandbox and other environments. Let the OHSU team know the sandbox is ready for testing. (Epic team will not need notification at this point, but we might want to include other sites if they want to test.) If bugs are found, repeat this step with new commits to master.
 
 ## Step 2: Release COACH and deploy to POC
 
@@ -47,10 +47,10 @@ Make any necessary changes to application.properties at /usr/local/coach/conf/co
 sudo systemctl restart coach-forking
 ```
 
-Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) document if needed, and let the team know that POC is ready for testing. If additional bugs are found, make changes to the repository and start the process over with sandbox testing.
+Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) document if needed, and let the team know that POC is ready for testing. This communication should include the Epic team. If additional bugs are found, make changes to the repository and start the process over with sandbox testing.
 
 ## Step 3: Deploy to Production
 
-Once the sandbox is thoroughly tested, push the release to production. This will be essentially the same process as the POC deployment. Check out the tagged version of the release. Update the application properties file for production, which may have different settings than POC. Restart the app. This may need to be timed after hours to avoid interruption. If there are additional things that require production testing, update the notes and let the team know.
+Once the sandbox is thoroughly tested, push the release to production. This will be essentially the same process as the POC deployment. Check out the tagged version of the release. Update the application properties file for production, which may have different settings than POC. Restart the app. This may need to be timed after hours to avoid interruption. If there are additional things that require production testing, update the notes and let all parties know, including other sites.
 
 
