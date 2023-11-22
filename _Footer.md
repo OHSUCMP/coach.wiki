@@ -1,0 +1,1 @@
+![COACH Logo](https://github.com/OHSUCMP/coach/blob/master/src/main/resources/static/images/coach-logo.png)
