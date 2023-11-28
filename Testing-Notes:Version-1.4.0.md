@@ -26,7 +26,7 @@
 
 ## Tester Issues Created
 
-[#113](https://github.com/OHSUCMP/coach/issues/113)
+[] #113
 
 ## Notes/Outcome
 
