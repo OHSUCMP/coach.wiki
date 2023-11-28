@@ -15,7 +15,7 @@ Make any necessary changes to application.properties at /usr/local/public-coach/
 sudo systemctl restart coach-docker
 ```
 
-Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) document. The new candidate version should follow [semantic versioning principles](https://semver.org/) and should go at the top of the page. Add testing instructions for the sandbox and other environments. Let the OHSU team know the sandbox is ready for testing. (Epic team will not need notification at this point, but we might want to include other sites if they want to test.) If bugs are found, repeat this step with new commits to master.
+Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) document. The new candidate version should follow [semantic versioning principles](https://semver.org/) and should go at the top of the page. Add testing instructions for the sandbox and other environments. Let the OHSU team know the sandbox is ready for testing, and provide a deadline of one week for completion. **During this time, no additional commits should be made to master except bug fixes.** (Epic team will not need notification at this point, but we might want to include other sites if they want to test.) If bugs are found, repeat this step with new commits to master.
 
 ## Step 2: Release COACH and deploy to POC
 
