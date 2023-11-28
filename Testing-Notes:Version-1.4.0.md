@@ -4,6 +4,8 @@
 * Implements REDCap workflow for consent and randomization
 * Adds a Resources tab for additional info to participants
 * Implements a consistent ordering of all recommendations on the home page. Recommendations will appear in this order: Blood Pressure Warning,Potential Adverse Reaction Detection,Monitoring, Therapy - Medicines, Therapy - Lifestyle changes, Hypertension Diagnosis
+* Implements an auto-timeout/logout function.  The default for this is 15 minutes.  After 14 minutes of inactivity, a modal dialog will appear on the screen informing the user of the impending timeout.  Clicking a button on that dialog closes it and resets the timer.
+* Implements active-session checking when the COACH window/tab receives focus, added to ensure that the auto-timeout function only occurs if a session is active, and to prevent access to COACH pages in the browser's "back" history.  If the session is found to be invalid, the page is replaced with a new "Unauthorized" page.
 
 ## Testing Instructions
 
@@ -16,6 +18,8 @@
 * You might also try navigating back to COACH after the following scenarios: failing screening, choosing not to consent, not finishing a survey, withdrawing from the study.
 * Review the resources tab for content
 * Review the order of recommendations on the home page. Usually, not all will show at once since recommendations are based on the specific record.
+* Session timeout: Log into COACH and move the mouse cursor off the COACH window.  Do not interact with the COACH window or tab at all for 14 minutes.  After 14 minutes, a modal dialog should appear.  Clicking the "Continue Session" button should hide the dialog and allow continued use of COACH.  Letting the timer count down to 0 should redirect you to an "inactivity-logout" page.
+* Preventing access to COACH pages via browser's "Back" button: Clicking the browser's "back" button after logging out of COACH, or by your session being expired via the auto-timeout function, should only very briefly display some static elements of the previous page, and be replaced by the "unauthorized" page thereafter.
 
 ### POC
 * Not released yet
