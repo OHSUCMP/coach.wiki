@@ -6,6 +6,7 @@
 * Implements a consistent ordering of all recommendations on the home page. Recommendations will appear in this order: Blood Pressure Warning,Potential Adverse Reaction Detection,Monitoring, Therapy - Medicines, Therapy - Lifestyle changes, Hypertension Diagnosis
 * Implements an auto-timeout/logout function.  The default for this is 15 minutes.  After 14 minutes of inactivity, a modal dialog will appear on the screen informing the user of the impending timeout.  Clicking a button on that dialog closes it and resets the timer.
 * Implements active-session checking when the COACH window/tab receives focus, added to ensure that the auto-timeout function only occurs if a session is active, and to prevent access to COACH pages in the browser's "back" history.  If the session is found to be invalid, the page is replaced with a new "Unauthorized" page.
+* [#114](https://github.com/OHSUCMP/coach/issues/114) Fixes errors in recommendations when an Epic patient without Blood Pressure observations is loaded into COACH
 
 ## Testing Instructions
 
@@ -23,10 +24,12 @@
 
 ### POC
 * Not released yet
+* View a patient that has no blood pressures within the last 2 years. If one can't be identified, test in production with the known patient (see below).
 
 ### Prod
 * Not released yet
-* REDCap will be disabled in prod until the trial begins, so testing is simply confirming that no consent process occurs when pulling up a new patient.
+* REDCap will be disabled in prod until the trial begins. Confirm that no consent process occurs when pulling up a new patient.
+* [Additional testing containing PHI](https://ohsuitg-my.sharepoint.com/:w:/r/personal/dunnem_ohsu_edu/Documents/From_Box/COACH%20High%20Blood%20Pressure/Phase2COACH/COACH%20App%20Testing/1.4.0/Production%20Testing.docx?d=w38607b56e8a44e54aa843d0834c705f1&csf=1&web=1&e=xpT21H)
 
 ## Tester Issues Created
 
