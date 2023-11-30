@@ -1,4 +1,4 @@
-# Candidate Version 1.4.0 - REDCap Integration, Resources Tab
+# Version 1.4.0 - REDCap Integration, Resources Tab
 
 ## Summary of Changes
 * Implements REDCap workflow for consent and randomization
@@ -10,7 +10,7 @@
 
 ## Testing Instructions
 
-### Sandbox
+### Sandbox - Completed
 * Move through the [consent workflow](https://user-images.githubusercontent.com/2576491/281543478-fd1f56c9-2a6d-4195-a139-6e5e66ab428e.png) in REDCap with some participants. Start by navigating to https://coach-sandbox.ohsu.edu/launch-patient and selecting a participant to authenticate as. If the participant has not been seen before, you should be directed to the Information Sheet in REDCap to begin consent. 
 * Fill out the information sheet, and confirm that the patient has been created in REDCap. You can do this in two ways:
 1. Go to the REDCap logging page and look for the recently created record: https://octri.ohsu.edu/redcap/redcap_v13.10.4/Logging/index.php?pid=6270
@@ -23,7 +23,6 @@
 * Preventing access to COACH pages via browser's "Back" button: Clicking the browser's "back" button after logging out of COACH, or by your session being expired via the auto-timeout function, should only very briefly display some static elements of the previous page, and be replaced by the "unauthorized" page thereafter.
 
 ### POC
-* Not released yet
 * View a patient that has no blood pressures within the last 2 years. If one can't be identified, test in production with the known patient (see below).
 
 ### Prod
@@ -34,6 +33,10 @@
 ## Tester Issues Created
 
 [#113](https://github.com/OHSUCMP/coach/issues/113) - (RESOLVED) Participants without information sheet get stuck
+[#120](https://github.com/OHSUCMP/coach/issues/120) - (RESOLVED in 1.4.1) Errors when expiring provision sessions through scheduled job
 
 ## Notes/Outcome
+
+* Sandbox testing performed by Michelle, Amy, and others
+* POC testing performed by Amy. Required a patch release 1.4.1.
 
