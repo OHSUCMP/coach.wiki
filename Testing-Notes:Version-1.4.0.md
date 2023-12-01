@@ -34,10 +34,10 @@
 
 * [#113](https://github.com/OHSUCMP/coach/issues/113) - (RESOLVED) Participants without information sheet get stuck
 * [#120](https://github.com/OHSUCMP/coach/issues/120) - (RESOLVED in 1.4.1) Errors when expiring provision sessions through scheduled job
-* [#114](https://github.com/OHSUCMP/coach/issues/114) - Reopened after sandbox testing
+* [#114](https://github.com/OHSUCMP/coach/issues/114) - (RESOLVED in 1.4.2) Reopened this issue after sandbox testing. The bug only impacted Epic.
 
 ## Notes/Outcome
 
 * Sandbox testing performed by Michelle, Amy, and others
-* POC testing performed by Amy. Required a patch release 1.4.1.
+* POC testing performed by Amy. Required patch releases 1.4.1 and 1.4.2.
 
