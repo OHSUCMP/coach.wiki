@@ -34,6 +34,7 @@
 
 * [#113](https://github.com/OHSUCMP/coach/issues/113) - (RESOLVED) Participants without information sheet get stuck
 * [#120](https://github.com/OHSUCMP/coach/issues/120) - (RESOLVED in 1.4.1) Errors when expiring provision sessions through scheduled job
+* [#114](https://github.com/OHSUCMP/coach/issues/114) - Reopened after sandbox testing
 
 ## Notes/Outcome
 
