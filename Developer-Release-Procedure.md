@@ -50,7 +50,8 @@ To deploy the release to POC, ssh to coach-dev and do the following, checking ou
 cd /usr/local/coach/coach
 git checkout master
 git pull
-git checkout tags/v1.4.0 -b v1.4.0
+git tag (to see the tags available)
+git checkout tags/v1.4.0 -b v1.4.0 (replace with the version of interest)
 ```
 Make any necessary changes to application.properties at /usr/local/coach/conf/coach. This file is used IN PLACE of the application properties file at src/main/resources in the COACH repository, so all key/value pairs must be present. Then restart:
 
@@ -68,7 +69,8 @@ Once the sandbox is thoroughly tested, push the release to production. This will
 cd /usr/local/coach/coach
 git checkout master
 git pull
-git checkout tags/v1.4.0 -b v1.4.0
+git tag (to see the tags available)
+git checkout tags/v1.4.0 -b v1.4.0 (replace with the version of interest)
 ```
 
 Make any necessary changes to application.properties at /usr/local/coach/conf/coach. This may have different settings than POC. Restart the app. This may need to be timed after hours to avoid interruption. If there are additional things that require production testing, update the notes and let all parties know, including other sites.
