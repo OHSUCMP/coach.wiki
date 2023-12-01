@@ -22,11 +22,11 @@
 * Session timeout: Log into COACH and move the mouse cursor off the COACH window.  Do not interact with the COACH window or tab at all for 14 minutes.  After 14 minutes, a modal dialog should appear.  Clicking the "Continue Session" button should hide the dialog and allow continued use of COACH.  Letting the timer count down to 0 should redirect you to an "inactivity-logout" page.
 * Preventing access to COACH pages via browser's "Back" button: Clicking the browser's "back" button after logging out of COACH, or by your session being expired via the auto-timeout function, should only very briefly display some static elements of the previous page, and be replaced by the "unauthorized" page thereafter.
 
-### POC
+### POC - Completed
 * View a patient that has no blood pressures within the last 2 years. If one can't be identified, test in production with the known patient (see below).
 
 ### Prod
-* Not released yet
+* Not deployed yet
 * REDCap will be disabled in prod until the trial begins. Confirm that no consent process occurs when pulling up a new patient.
 * [Additional testing containing PHI](https://ohsuitg-my.sharepoint.com/:w:/r/personal/dunnem_ohsu_edu/Documents/From_Box/COACH%20High%20Blood%20Pressure/Phase2COACH/COACH%20App%20Testing/1.4.0/Production%20Testing.docx?d=w38607b56e8a44e54aa843d0834c705f1&csf=1&web=1&e=xpT21H)
 
