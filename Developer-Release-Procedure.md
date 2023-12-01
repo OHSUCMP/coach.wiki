@@ -48,6 +48,7 @@ To deploy the release to POC, ssh to coach-dev and do the following, checking ou
 
 ```
 cd /usr/local/coach/coach
+git checkout master
 git pull
 git checkout tags/v1.4.0 -b v1.4.0
 ```
@@ -61,6 +62,15 @@ Update the [Testing Notes](https://github.com/OHSUCMP/coach/wiki/Testing-Notes) 
 
 ## Step 4: Deploy to Production
 
-Once the sandbox is thoroughly tested, push the release to production. This will be essentially the same process as the POC deployment. Check out the tagged version of the release. Update the application properties file for production, which may have different settings than POC. Restart the app. This may need to be timed after hours to avoid interruption. If there are additional things that require production testing, update the notes and let all parties know, including other sites.
+Once the sandbox is thoroughly tested, push the release to production. This will be essentially the same process as the POC deployment. ssh to coach and check out a new branch for the tagged release:
+
+```
+cd /usr/local/coach/coach
+git checkout master
+git pull
+git checkout tags/v1.4.0 -b v1.4.0
+```
+
+Make any necessary changes to application.properties at /usr/local/coach/conf/coach. This may have different settings than POC. Restart the app. This may need to be timed after hours to avoid interruption. If there are additional things that require production testing, update the notes and let all parties know, including other sites.
 
 
