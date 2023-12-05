@@ -1,18 +1,18 @@
-# Candidate Version 1.5.0 - REDCap Integration, Resources Tab
+# Candidate Version 1.5.0 - View for Control Group, Care Team Messages, FAQ
 
 ## Summary of Changes
 * [#116](https://github.com/OHSUCMP/coach/issues/116) Handles REDCap Downtime with a message to Participant
 * [#45](https://github.com/OHSUCMP/coach/issues/45) Adds FAQ page to Resources
 * [#74](https://github.com/OHSUCMP/coach/issues/74) Care Team messages rewrite
 * [#125](https://github.com/OHSUCMP/coach/issues/125) Add project version to footer
+* [#64](https://github.com/OHSUCMP/coach/issues/64) Home page for Control group
 
 ## Testing Instructions
-
-Not ready for testing.
 
 ### Sandbox
 1. Review FAQ page - some adjustments were made to the doc provided, so someone should review thoroughly
 2. Pull up patient "Untreated Adverse Events". Click on each of the 2 "Contact your Care Team" links in their recommendations to review the text and flow for submitting information to the care team. One is due to side effects and the other due to ongoing high blood pressure.
+3. Review patient "Olivia S" when REDCap is enabled. This patient is randomized as "Usual Care" and should see the basic view.
 
 ### POC
 
@@ -21,6 +21,7 @@ Not ready for testing.
 ## Tester Issues Created
 
 * [#127](https://github.com/OHSUCMP/coach/issues/127) Calculations in care team messages
+* [#124](https://github.com/OHSUCMP/coach/issues/124) Fix popup instructions for sending a message to work with Cerner MyHealth
 
 ## Notes/Outcome
 
