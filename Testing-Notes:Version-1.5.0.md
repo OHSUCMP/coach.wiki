@@ -9,7 +9,10 @@
 
 ## Testing Instructions
 
-### Sandbox
+### Sandbox 
+
+[Launch the sandbox](https://coach-sandbox.ohsu.edu/launch-patient)
+
 1. Review FAQ page - some adjustments were made to the doc provided, so someone should review thoroughly
 2. Pull up patient "Untreated Adverse Events". Click on each of the 2 "Contact your Care Team" links in their recommendations to review the text and flow for submitting information to the care team. One is due to side effects and the other due to ongoing high blood pressure.
 3. Review patient "Olivia S" when REDCap is enabled. This patient is randomized as "Usual Care" and should see the basic view.
