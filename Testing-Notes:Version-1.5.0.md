@@ -6,6 +6,7 @@
 * [#74](https://github.com/OHSUCMP/coach/issues/74) Care Team messages rewrite
 * [#125](https://github.com/OHSUCMP/coach/issues/125) Add project version to footer
 * [#64](https://github.com/OHSUCMP/coach/issues/64) Home page for Control group
+* [#132](https://github.com/OHSUCMP/coach/issues/132) update AdverseEvent Condition codes
 
 ## Testing Instructions
 
