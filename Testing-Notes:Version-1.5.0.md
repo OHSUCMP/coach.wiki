@@ -24,8 +24,8 @@
 
 ## Tester Issues Created
 
-* [#127](https://github.com/OHSUCMP/coach/issues/127) Calculations in care team messages
-* [#124](https://github.com/OHSUCMP/coach/issues/124) Fix popup instructions for sending a message to work with Cerner MyHealth
+* [#127](https://github.com/OHSUCMP/coach/issues/127) RESOLVED Calculations in care team messages
+* [#124](https://github.com/OHSUCMP/coach/issues/124) RESOLVED Fix popup instructions for sending a message to work with Cerner MyHealth
 
 ## Notes/Outcome
 
