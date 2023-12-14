@@ -7,8 +7,6 @@
 
 ### Sandbox 
 
-[Launch the sandbox](https://coach-sandbox.ohsu.edu/launch-patient)
-
 1. Clinician View : Launch _COACH Sandbox - EHR Launch_ via Meld Sandbox (https://meld.interop.community/COACHsandbox/apps) to launch COACH in the `CARE_TEAM` context, for a patient who has not yet consented through REDCap.  Test for each _RedcapDataAccessGroup_ value: `OHSU`, `MU`, `VUMC`.  (Note: the data access group value is set in _application.properties_ and will require an application restart between tests for different access groups)
 
 ### POC
