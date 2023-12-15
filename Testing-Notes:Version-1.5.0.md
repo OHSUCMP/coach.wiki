@@ -1,4 +1,4 @@
-# Candidate Version 1.5.0 - View for Control Group, Care Team Messages, FAQ
+# Version 1.5.0 - View for Control Group, Care Team Messages, FAQ
 
 ## Summary of Changes
 * [#116](https://github.com/OHSUCMP/coach/issues/116) Handles REDCap Downtime with a message to Participant
@@ -17,12 +17,14 @@
 2. Pull up patient "Untreated Adverse Events". Click on each of the 2 "Contact your Care Team" links in their recommendations to review the text and flow for submitting information to the care team. One is due to side effects and the other due to ongoing high blood pressure.
 3. Review patient "Olivia S" when REDCap is enabled. This patient is randomized as "Usual Care" and should see the basic view.
 
-### POC
+### POC - Released 12/15
 
 1. Pull up COACH in Epic POC for Rose, Pink FHIR.
 2. Click on the "Contact your Care Team" link on the home page. Review the page to confirm latest language, and click on Copy and Paste to ensure the language contains instructions for OHSU's instance of Epic.
 
 ### Prod
+
+No testing required other than making sure it's up.
 
 ## Tester Issues Created
 
