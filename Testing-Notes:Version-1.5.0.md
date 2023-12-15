@@ -33,6 +33,8 @@
 
 ## Notes/Outcome
 
+* Michelle and Amy tested the sandbox and issues were resolved and retested.
+
 ## Developer Notes
 
 Properties file changes:
