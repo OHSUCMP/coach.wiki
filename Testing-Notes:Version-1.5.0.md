@@ -39,10 +39,11 @@ No testing required other than making sure it's up.
 ## Developer Notes
 
 Properties file changes:
-1. contact.instructions-html replaces mychart.login.url and mychart.askAMedicalQuestion.url
+1. `contact.instructions-html` replaces `mychart.login.url` and `mychart.askAMedicalQuestion.url`
 2. These two lines were added to the top of all properties files. They allow the release version to show up in the footer of the app:
 ```
 app.name=@project.artifactId@
 app.version=@project.version@
 
 ```
+3. added property `cqfruler.cdshooks.basic-group.allow-filter.csv=plandefinition-HypertensiveEmergency,plandefinition-AdverseEvents`
