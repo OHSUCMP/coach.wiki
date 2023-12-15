@@ -26,7 +26,7 @@
 * View a patient that has no blood pressures within the last 2 years. If one can't be identified, test in production with the known patient (see below).
 
 ### Prod
-* Not deployed yet
+* Deployed 12/12
 * REDCap will be disabled in prod until the trial begins. Confirm that no consent process occurs when pulling up a new patient.
 * [Additional testing containing PHI](https://ohsuitg-my.sharepoint.com/:w:/r/personal/dunnem_ohsu_edu/Documents/From_Box/COACH%20High%20Blood%20Pressure/Phase2COACH/COACH%20App%20Testing/1.4.0/Production%20Testing.docx?d=w38607b56e8a44e54aa843d0834c705f1&csf=1&web=1&e=xpT21H)
 
@@ -42,5 +42,6 @@
 * POC testing performed by Amy. Original target version was 1.4.0. Required patch releases 1.4.1 and 1.4.2.
 * Test for 1.4.1: Developer testing: Enable REDCap and begin a provisional session. Check the logs after 1 hour to see if the session expires.
 * Test for 1.4.2: Load patient Helena C DMICE. Ensure recommendations are correct and look at calls to CQFRuler to ensure a fake condition is in the prefetch.
+* Prod testing performed by Amy.
 
 
