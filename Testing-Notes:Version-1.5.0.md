@@ -20,6 +20,9 @@
 
 ### POC
 
+1. Pull up COACH in Epic POC for Rose, Pink FHIR.
+2. Click on the "Contact your Care Team" link on the home page. Review the page to confirm latest language, and click on Copy and Paste to ensure the language contains instructions for OHSU's instance of Epic.
+
 ### Prod
 
 ## Tester Issues Created
