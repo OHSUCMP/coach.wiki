@@ -20,4 +20,5 @@
 ## Developer Notes
 
 ### Properties file changes:
+1. `redcap.patient-launch-url` replaces `launch.url` and is relocated to under _REDCap_ related properties
 
