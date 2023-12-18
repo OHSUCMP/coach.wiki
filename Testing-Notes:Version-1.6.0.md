@@ -7,7 +7,7 @@
 * [#133](https://github.com/OHSUCMP/coach/issues/133) Adjust configuration for REDCap launch url
 * [#132](https://github.com/OHSUCMP/coach/issues/132) New adverse event conditions
 * [#66](https://github.com/OHSUCMP/coach/issues/66) Link to report AEs through REDCap and new side effects list
-* [#88](https://github.com/OHSUCMP/coach/issues/80) implement BP entry range validation
+* [#80](https://github.com/OHSUCMP/coach/issues/80) implement BP entry range validation
 
 ## Testing Instructions
 
