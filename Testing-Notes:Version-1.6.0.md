@@ -8,6 +8,7 @@
 * [#132](https://github.com/OHSUCMP/coach/issues/132) New adverse event conditions
 * [#66](https://github.com/OHSUCMP/coach/issues/66) Link to report AEs through REDCap and new side effects list
 * [#80](https://github.com/OHSUCMP/coach/issues/80) implement BP entry range validation
+* [#138](https://github.com/OHSUCMP/coach/issues/138) Omron integration - synchronize action needs to occur synchronously in separate thread
 
 ## Testing Instructions
 
@@ -19,6 +20,7 @@
 4. New side effects list: The side effects page on the resources tab should be updated to match [this](https://ohsuitg.sharepoint.com/sites/PROJ.COACH/Shared%20Documents/General/3-2%20COACH%20build/Infographics/AE%20List.png?csf=1&web=1&e=kQJkgF&cid=86044f35-5355-4262-b89e-ad632700c7bc)
 5. Report AEs through REDCap: There is a new section at the bottom of the home page with information about side effects and a link to report in REDCap. See the [ticket](https://github.com/OHSUCMP/coach/issues/66) for the text expected. You should be able to walk through the flow of reporting an AE. You should be able to report a second AE later, although a refresh of the page or new login is required. Confirm that the AE gets pushed to REDCap and stored under the correct patient.
 6. BP range validation: Go to the _Home BP Entry_ screen and attempt to enter systolic and diastolic values that are out of range.  Systolic must be between 50 and 300, while Diastolic must be between 30 and 200.
+7. Omron synchronization test : synchronize test Omron data in POC to a user that doesn't have any Omron readings synchronized yet.  Control should return directly to COACH after clicking "Allow" on the "Check the permissions you wish to grant" Omron page.  The home page should display the text "Omron data is currently synchronizing.  Please wait..." under the graph where the Omron synchronize link was previously displayed.  Refreshing the page should eventually show the newly synchronized Omron vitals in the chart, with the aforementioned "Please wait" text replaced with a "Omron data last synchronized ..." text.  These vitals should also be available in Epic via the patient's appropriate flowsheets.
 
 ### POC
 
