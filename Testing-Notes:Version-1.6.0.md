@@ -26,6 +26,8 @@
 
 ## Tester Issues Created
 
+[#145](https://github.com/OHSUCMP/coach/issues/145) (RESOLVED) Patients without BP data cannot navigate to BP entry page
+
 ## Notes/Outcome
 
 ## Developer Notes
