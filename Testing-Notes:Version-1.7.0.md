@@ -4,12 +4,14 @@
 
 * [#138](https://github.com/OHSUCMP/coach/issues/138) Omron integration - synchronize action needs to occur synchronously in separate thread
 * [#140](https://github.com/OHSUCMP/coach/issues/140) establish mechanism to embed SSL certificate within COACH, so COACH can run with SSL without need for intermediate proxy
+* [#80](https://github.com/OHSUCMP/coach/issues/80) implement BP entry range validation
 
 ## Testing Instructions
 
 ### Sandbox 
 
 1. Omron synchronization test : synchronize test Omron data in POC to a user that doesn't have any Omron readings synchronized yet.  Control should return directly to COACH after clicking "Allow" on the "Check the permissions you wish to grant" Omron page, with no perceptible *significant* delay (should happen within a couple seconds or so, *not* tens of seconds or minutes).  The home page should display the text "Omron data is currently synchronizing.  Please wait..." under the graph where the Omron synchronize link was previously displayed.  Refreshing the page should eventually show the newly synchronized Omron vitals in the chart, with the aforementioned "Please wait" text replaced with a "Omron data last synchronized ..." text.  These vitals should also be available in Epic via the patient's appropriate flowsheets.
+2. BP range validation: Go to the _Home BP Entry_ screen and attempt to enter systolic and diastolic values that are out of range.  Systolic must be between 50 and 300, while Diastolic must be between 30 and 200.
 
 ### POC
 
