@@ -3,6 +3,7 @@
 ## Summary of Changes
 
 * [#138](https://github.com/OHSUCMP/coach/issues/138) Omron integration - synchronize action needs to occur synchronously in separate thread
+* [#140](https://github.com/OHSUCMP/coach/issues/140) establish mechanism to embed SSL certificate within COACH, so COACH can run with SSL without need for intermediate proxy
 
 ## Testing Instructions
 
