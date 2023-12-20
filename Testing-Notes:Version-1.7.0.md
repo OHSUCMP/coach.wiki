@@ -19,6 +19,7 @@
 ## Notes/Outcome
 
 ## Developer Notes
+- SSL/TLS can be tested in this release by setting `server.ssl.enabled=true` in _application.properties_.  Ensure that `server.ssl.key-store` refers to a valid path.  Once enabled, COACH should only accept HTTPS requests.  (note: we don't need this at any of our OHSU instances since we have that proxy in place which handles it, but MU will need this)
 
 ### Properties file changes:
 
