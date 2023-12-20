@@ -1,4 +1,4 @@
-# Candidate Version 1.7.0 - Clinician View
+# Candidate Version 1.7.0
 
 ## Summary of Changes
 
