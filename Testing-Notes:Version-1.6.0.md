@@ -25,7 +25,7 @@
 ## Tester Issues Created
 
 * [#145](https://github.com/OHSUCMP/coach/issues/145) (RESOLVED) Patients without BP data cannot navigate to BP entry page
-* [#148](https://github.com/OHSUCMP/coach/issues/148) REDCap workflow prevents user from returning to Beliefs survey
+* [#148](https://github.com/OHSUCMP/coach/issues/148) REDCap workflow prevents user from returning to Beliefs survey: This issue will be punted to 1.8.0 due to holiday coverage.
 * [#149](https://github.com/OHSUCMP/coach/issues/149) (RESOLVED) VUMC Clinician View tweaks
 
 ## Notes/Outcome
