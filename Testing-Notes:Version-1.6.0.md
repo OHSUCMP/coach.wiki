@@ -27,6 +27,7 @@
 * [#145](https://github.com/OHSUCMP/coach/issues/145) (RESOLVED) Patients without BP data cannot navigate to BP entry page
 * [#148](https://github.com/OHSUCMP/coach/issues/148) REDCap workflow prevents user from returning to Beliefs survey: This issue will be punted to 1.8.0 due to holiday coverage.
 * [#149](https://github.com/OHSUCMP/coach/issues/149) (RESOLVED) VUMC Clinician View tweaks
+* [#152](https://github.com/OHSUCMP/coach/issues/152) (RESOLVED) Configuration tweaks to support footer version
 
 ## Notes/Outcome
 
@@ -82,4 +83,5 @@ Tested with consented participant "Kyle J". Filled out a first AE. Refreshed the
 
 ### Properties file changes:
 1. `redcap.patient-launch-url` replaces `launch.url` and is relocated to under _REDCap_ related properties
+2. Remove the app.name and app.version properties from external configuration so they are read in from the classpath application.properties file instead.
 
