@@ -6,6 +6,7 @@
 * [#140](https://github.com/OHSUCMP/coach/issues/140) establish mechanism to embed SSL certificate within COACH, so COACH can run with SSL without need for intermediate proxy
 * [#80](https://github.com/OHSUCMP/coach/issues/80) implement BP entry range validation
 * [#36](https://github.com/OHSUCMP/coach/issues/36) implement BP goal range validation
+* [#151](https://github.com/OHSUCMP/coach/issues/151) Omron integration - only sync data up to 30 days before randomization date.
 
 ## Testing Instructions
 
