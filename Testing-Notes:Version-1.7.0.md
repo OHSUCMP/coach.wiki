@@ -19,6 +19,7 @@
 ### POC
 
 ### Prod
+1. On initial Omron sync, readings should only be retrieved from the date starting at 30 days before the user's REDCap randomization date.
 
 ## Tester Issues Created
 
