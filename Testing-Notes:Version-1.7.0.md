@@ -1,4 +1,4 @@
-# Candidate Version 1.7.0 - Omron sync performance, SSL
+# Version 1.7.0 - Omron sync performance, SSL
 
 ## Summary of Changes
 
