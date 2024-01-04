@@ -1,4 +1,4 @@
-# Candidate Version 1.6.0 - Clinician View, REDCap Refactor, Adverse Events
+# Version 1.6.0 - Clinician View, REDCap Refactor, Adverse Events
 
 ## Summary of Changes
 
