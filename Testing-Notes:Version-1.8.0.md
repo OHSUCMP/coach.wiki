@@ -28,7 +28,7 @@ fhir.vitals-writeback-strategy=PATIENT
 ```
 
 - removed `fhir.observation.bp-write` property
-- added `fhir.vitals-writeback-strategy` which replaces `fhir.observation.bp-write` and instead of the value being a boolean, it is now a FHIR Strategy, which can be `PATIENT`, `BACKEND`, or `DISABLED`.
+- added `fhir.vitals-writeback-strategy` which replaces `fhir.observation.bp-write` and instead of the value being a _boolean_, it is now a _FhirStrategy_ enum value, which can be `PATIENT`, `BACKEND`, or `DISABLED`.
 
 #### fhirconfig.properties:
 ```
@@ -57,6 +57,5 @@ ServiceRequest.Query=ServiceRequest?subject={subject}&category=4
 ServiceRequest.Strategy=BACKEND
 ```
 
-added the above `Strategy` properties to denote which kind of strategy to use for issuing the specified queries. valid options are `PATIENT`, `BACKEND`, or `DISABLED`
-
-also added `ServiceRequest.Query` to denote the query used to make _ServiceRequest_ queries
+- added the above `Strategy` properties to denote which kind of strategy to use for issuing the specified queries, which relate to the _FhirStrategy_ enum.  valid options are `PATIENT`, `BACKEND`, or `DISABLED`
+- also added `ServiceRequest.Query` to denote the query used to make _ServiceRequest_ queries
