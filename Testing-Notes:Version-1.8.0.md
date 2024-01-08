@@ -28,7 +28,7 @@ fhir.vitals-writeback-strategy=PATIENT
 ```
 
 - removed `fhir.observation.bp-write` property
-- added `fhir.vitals-writeback-strategy` which replaces `fhir.observation.bp-write` and instead of the value being a _boolean_, it is now a _FhirStrategy_ enum value, which can be `PATIENT`, `BACKEND`, or `DISABLED`.
+- added `fhir.vitals-writeback-strategy` which conceptually replaces `fhir.observation.bp-write` as an indicator about not just _whether_ to write vitals back to a source FHIR server, but specifically _how_ to write them back.  instead of the value being a _boolean_, it is now a _FhirStrategy_ enum value, which can be `PATIENT`, `BACKEND`, or `DISABLED`.
 
 #### fhirconfig.properties:
 ```
