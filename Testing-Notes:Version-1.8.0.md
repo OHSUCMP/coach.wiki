@@ -30,8 +30,8 @@ service-request-order.bp-goal.note.diastolic-regex=Diastolic: ([0-9]+)
 ```
 
 - `service-request-order.bp-goal.custom-codings` - this documents one or more custom codings that can be used to identify a "BP goal" _ServiceRequest_ resource
-- `service-request-order.bp-goal.note.systolic-regex` - this is a regular expression match string with precisely one grouping (denoted by parentheses) where the text within the group is the systolic value that can be parsed as an integer
-- `service-request-order.bp-goal.note.diastolic-regex` - this is a regular expression match string with precisely one grouping (denoted by parentheses) where the text within the group is the diastolic value that can be parsed as an integer
+- `service-request-order.bp-goal.note.systolic-regex` - this is a regular expression match string which will be issued against a `ServiceRequest.note` element, with precisely one grouping (denoted by parentheses) where the text within the group is the systolic value that can be parsed as an integer
+- `service-request-order.bp-goal.note.diastolic-regex` - this is a regular expression match string which will be issued against a `ServiceRequest.note` element, with precisely one grouping (denoted by parentheses) where the text within the group is the diastolic value that can be parsed as an integer
 
 #### fhirqueries.properties
 ```
