@@ -1,0 +1,16 @@
+# Candidate Version 1.10.0 - tying up loose ends
+
+## Summary of Changes
+
+* [#167](https://github.com/OHSUCMP/coach/issues/167) complete UI error reporting logic
+* [#169](https://github.com/OHSUCMP/coach/issues/169) add favicon.ico
+* [#170](https://github.com/OHSUCMP/coach/issues/170) upgrade Chart.js libraries
+
+## Testing Instructions
+
+### Sandbox 
+
+### POC
+
+## Developer Notes
+
