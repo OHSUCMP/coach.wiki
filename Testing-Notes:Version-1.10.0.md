@@ -4,7 +4,7 @@
 
 * [#167](https://github.com/OHSUCMP/coach/issues/167) complete UI error reporting logic
 * [#169](https://github.com/OHSUCMP/coach/issues/169) add favicon.ico
-* [#170](https://github.com/OHSUCMP/coach/issues/170) upgrade Chart.js libraries
+* [#170](https://github.com/OHSUCMP/coach/issues/170) resolve Chart.js vulnerability
 * [#171](https://github.com/OHSUCMP/coach/issues/171) improve documentation in properties files
 
 ## Testing Instructions
