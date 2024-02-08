@@ -1,4 +1,4 @@
-# Candidate Version 1.10.0 - tying up loose ends
+# Candidate Version 1.10.0 - Tying up loose ends
 
 ## Summary of Changes
 
