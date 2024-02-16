@@ -16,3 +16,20 @@
 
 ## Developer Notes
 
+This release includes significant documentation of properties files.  While crafting this documentation, certain discrepancies became apparent, such as properties existing but never being used, or the naming of certain properties being inappropriate or otherwise confusing.  An effort has been made to resolve these discrepancies.
+
+These are safe changes to make, but care should be taken to ensure that properties are updated accordingly.
+
+### Properties file changes:
+
+#### fhirconfig.properties:
+
+- Renamed `service-request-order.bp-goal.custom-codings` to `service-request-order.bp-goal.codings` because the _custom-_ prefix is used by convention to indicate that there are hard-coded codings that will always be used, and these _custom_ ones are used _in addition to_ those hard-coded ones.  That is not the case here; these codings **must** be specified.
+
+#### fhirqueries.properties:
+
+- Removed `Observation.Category.Query` - it is never used
+- Removed `Observation.Category.Strategy` - it is never used
+- Renamed `Observation.Code.Query` to `Observation.Query` as specifying `Code` is superfluous and unnecessary now that the `Category` form no longer exists
+- Renamed `Observation.Code.Strategy` to `Observation.Strategy` as specifying `Code` is superfluous and unnecessary now that the `Category` form no longer exists
+ 
