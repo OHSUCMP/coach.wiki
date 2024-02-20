@@ -29,6 +29,7 @@ These are safe changes to make, but care should be taken to ensure that properti
 - Renamed `smart.patient.redirectUri` to `smart.redirectUri`, since redirectUri is identical between _patient_ and _ehr_ contexts
 - Removed `smart.ehr.redirectUri` since it is now redundant to `smart.redirectUri` and no longer used
 - Renamed `smart.patient.iss` to `smart.iss` since iss is common and used for both _/launch-patient_ and _/launch-ehr_ endpoints
+- Renamed `feature.button.clear-supplemental-data.show` to `feature.clear-supplemental-data.enabled`
 
 #### fhirconfig.properties:
 
