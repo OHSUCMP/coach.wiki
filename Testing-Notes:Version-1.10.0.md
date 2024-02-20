@@ -22,6 +22,14 @@ These are safe changes to make, but care should be taken to ensure that properti
 
 ### Properties file changes:
 
+#### application.properties:
+
+- Renamed `smart.patient.scope` to `smart.scope`, since scope is identical between _patient_ and _ehr_ contexts
+- Removed `smart.ehr.scope` since it is now redundant to `smart.scope` and no longer used
+- Renamed `smart.patient.redirectUri` to `smart.redirectUri`, since redirectUri is identical between _patient_ and _ehr_ contexts
+- Removed `smart.ehr.redirectUri` since it is now redundant to `smart.redirectUri` and no longer used
+- Renamed `smart.patient.iss` to `smart.iss` since iss is common and used for both _/launch-patient_ and _/launch-ehr_ endpoints
+
 #### fhirconfig.properties:
 
 - Renamed `service-request-order.bp-goal.custom-codings` to `service-request-order.bp-goal.codings` because the _custom-_ prefix is used by convention to indicate that there are hard-coded codings that will always be used, and these _custom_ ones are used _in addition to_ those hard-coded ones.  That is not the case here; these codings **must** be specified.
