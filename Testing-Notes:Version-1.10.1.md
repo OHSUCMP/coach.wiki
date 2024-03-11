@@ -4,7 +4,7 @@
 
 * [#181](https://github.com/OHSUCMP/coach/issues/181) improve auditing around vitals writeback failures
 * [#182](https://github.com/OHSUCMP/coach/issues/182) ensure that home setting extension gets added to observations before bundling
-* [#182](https://github.com/OHSUCMP/coach/issues/185) add readingDate timestamp to BP and Pulse audit logs
+* [#185](https://github.com/OHSUCMP/coach/issues/185) add readingDate timestamp to BP and Pulse audit logs
 
 ## Testing Instructions
 
