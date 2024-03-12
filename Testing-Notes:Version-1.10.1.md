@@ -8,7 +8,9 @@
 
 ## Testing Instructions
 
-### Sandbox 
+### Sandbox
+
+Used the sandbox Patient "No Extensions". This test case has 12 readings with the configured "home panel" LOINC of 72076-3 and no extension element in any of the observations. COACH properly interprets these as Home BPs based on the LOINC and adds the extension before forwarding to CQF Ruler.  
 
 ### POC
 
