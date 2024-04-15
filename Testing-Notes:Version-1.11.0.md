@@ -18,7 +18,7 @@
 
 #193
 With REDCap integration OFF:
-1. Go to Meld sandbox and choose the EHR launch. Select any patient. No banner should be shown, since "enrollment" doesn't matter when REDCap is disabled.
+1. :white_check_mark: Go to Meld sandbox and choose the EHR launch. Select any patient. No banner should be shown, since "enrollment" doesn't matter when REDCap is disabled.
 
 With REDCap integration ON and POINTED TO THE TEST PROJECT:
 1. Go to Meld sandbox and choose the Patient launch. Choose a patient and fill out the information sheet and consent, then close the tab.
