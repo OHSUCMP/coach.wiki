@@ -26,9 +26,9 @@ With REDCap integration ON and POINTED TO THE TEST PROJECT:
 3. :white_check_mark: Go to Meld sandbox and choose the Patient launch. Choose the same patient again and fill out all required surveys then close the tab. Log in to REDCap as an admin and randomize the patient to complete their enrollment.
 4. :white_check_mark: Go to Meld sandbox and choose the EHR launch. Choose the same patient. The banner should no longer be shown with the patient fully enrolled.
 
-# 187
+#187
 
-Walk through the cases in this [slideshow](https://github.com/OHSUCMP/coach/files/14981471/COACH_changes_20240412.pptx)
+:white_check_mark: Walk through the cases in this [slideshow](https://github.com/OHSUCMP/coach/files/14981471/COACH_changes_20240412.pptx)
 
 ## Developer Notes
 
