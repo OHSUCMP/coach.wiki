@@ -11,7 +11,9 @@
 ## Testing Instructions
 
 #189 should be tested by VUMC by reverting their Plan Definition changes
+
 #191 was tested locally
+
 #192 can only fully be tested in prod by someone with OMRON access. The risk is low, so testing is probably unnecessary.
 
 ### Sandbox
