@@ -1,4 +1,4 @@
-# Candidate Version 1.11.0 - Enhancements/Bug Fixes
+# Version 1.11.0 - Enhancements/Bug Fixes
 
 ## Summary of Changes
 
