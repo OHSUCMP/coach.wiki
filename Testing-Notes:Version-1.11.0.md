@@ -7,6 +7,7 @@
 * [#192](https://github.com/OHSUCMP/coach/issues/192) OMRON synchronizing text update
 * [#193](https://github.com/OHSUCMP/coach/issues/193) Clinician Banner when viewing an unenrolled patient
 * [#187](https://github.com/OHSUCMP/coach/issues/187) Hypotension workflow changes
+* [#198](https://github.com/OHSUCMP/coach/issues/198) Address feedback from testing/review
 
 ## Testing Instructions
 
