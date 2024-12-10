@@ -2,7 +2,7 @@
 
 ## Summary of Changes
 
-* [#226](https://github.com/OHSUCMP/coach/issues/230) rename "level" column in "audit_data" table
+* [#230](https://github.com/OHSUCMP/coach/issues/230) rename "level" column in "audit_data" table
 
 ## Testing Instructions
 
