@@ -3,7 +3,9 @@
 ## Summary of Changes
 
 * [#232](https://github.com/OHSUCMP/coach/issues/232) fix edge-case EncounterMatcher bug
-* [#233](https://github.com/OHSUCMP/coach/issues/233) upgrade Spring Boot version to resolve vulnerability stuff for MU
+* [#233](https://github.com/OHSUCMP/coach/issues/233) upgrade dependencies to resolve identified vulnerabilities for MU
+* [#235](https://github.com/OHSUCMP/coach/issues/235) miscellaneous logging and fixes for MU
+
 
 ## Testing Instructions
 
