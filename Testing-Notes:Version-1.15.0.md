@@ -14,7 +14,26 @@
 ### POC
 
 ## Developer Notes
+
+### Spring Boot Upgrade
 This version includes an update to Spring Boot Starter Parent, upgrading from 2.6.7 to 3.4.0.  Most everything seems to work just fine out of the box, but I did need to make some changes to imports that used to bring in `javax.persistence.*`, which has changed to `jakarta.persistence.*`.  Had to also adjust a `@ManyToMany` relationship on the _ValueSet_ entity, but I tested all that out after the update and it's working just fine.  Also updated Gson and MySQL dependencies as my IDE began to yell about those after the update, but they all seem to work great now too.  I also tested the ability to serve encrypted traffic via SSL/TLS, which worked great too.  All said and done, a relatively painless update as best I can tell.
+
+### HAPI FHIR Upgrade
+This version also includes an update to the HAPI FHIR libraries, upgrading from 6.2.5 to 7.6.0.  By all accounts, this does not appear to contain any breaking changes.
+
+### Processing order of BP Observations has changed
+In `BaseVendorTransformer` the processing order of _Observation_ resources has been modified in _transformIncomingBloodPressureReadings_.  Previously, an _Observation_ was checked for _Codings_ in the following order:
+1. Panel
+1. Systolic
+1. Diastolic
+1. Protocol 
+
+It was observed at MU that some _Observation_ resources that contained only systolic or diastolic readings _also contained_ a panel coding, causing those component _Observation_ resources to be erroneously treated as panels.  The order has been modified to resolve this by moving the _Panel_ check to after the _Diastolic_ check.  This is the new order:
+
+1. Systolic
+1. Diastolic
+1. Panel
+1. Protocol
 
 ### Properties file changes:
 
