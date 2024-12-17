@@ -35,7 +35,7 @@ It was observed at MU that some _Observation_ resources that contained only syst
 1. Panel
 1. Protocol
 
-### Properties file changes:
+### Properties File Changes
 
 #### application.properties:
 
