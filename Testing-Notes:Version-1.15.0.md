@@ -21,7 +21,7 @@ This version includes an update to Spring Boot Starter Parent, upgrading from 2.
 ### HAPI FHIR Upgrade
 This version also includes an update to the HAPI FHIR libraries, upgrading from 6.2.5 to 7.6.0.  By all accounts, this does not appear to contain any breaking changes.
 
-### Processing order of BP Observations has changed
+### Processing order of incoming BP Observations has changed
 In `BaseVendorTransformer` the processing order of _Observation_ resources has been modified in _transformIncomingBloodPressureReadings_.  Previously, an _Observation_ was checked for _Codings_ in the following order:
 1. Panel
 1. Systolic
