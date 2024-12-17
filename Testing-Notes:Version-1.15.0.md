@@ -38,3 +38,9 @@ It was observed at MU that some _Observation_ resources that contained only syst
 ### Properties file changes:
 
 #### application.properties:
+
+#### fhirconfig.properties:
+
+#### fhirqueries.properties:
+
+#### logback.xml:
