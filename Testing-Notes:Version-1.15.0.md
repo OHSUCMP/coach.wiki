@@ -1,7 +1,7 @@
 # Version 1.15.0
 
 ## Summary of Changes
-
+* [#223](https://github.com/OHSUCMP/coach/issues/223) auto-shutdown workspace - wipe existing jobs for session on login before creating new job
 * [#232](https://github.com/OHSUCMP/coach/issues/232) fix edge-case EncounterMatcher bug
 * [#233](https://github.com/OHSUCMP/coach/issues/233) upgrade dependencies to resolve identified vulnerabilities for MU
 * [#235](https://github.com/OHSUCMP/coach/issues/235) miscellaneous fixes and debug logging for MU integration
