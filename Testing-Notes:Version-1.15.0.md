@@ -6,7 +6,7 @@
 * [#233](https://github.com/OHSUCMP/coach/issues/233) upgrade dependencies to resolve identified vulnerabilities for MU
 * [#235](https://github.com/OHSUCMP/coach/issues/235) miscellaneous fixes and debug logging for MU integration
 * [#237](https://github.com/OHSUCMP/coach/issues/237) fix that silly issue with the "Enter more blood pressures" icon and label appearing multiple times on the home page
-
+* [#243](https://github.com/OHSUCMP/coach/issues/243) fix CodeQL and update GitHub Actions
 
 ## Testing Instructions
 
@@ -24,6 +24,9 @@ This version also includes an update to the HAPI FHIR libraries, upgrading from 
 
 ### SMART-on-FHIR JavaScript Libraries Upgrade
 This version also includes an update to the SMART-on-FHIR JavaScript libraries from 2.4.0 to 2.5.4.  This included a breaking change in how the handshake is received and processed by _fhir-complete-handshake.mustache_, but has been resolved.
+
+### CQF-Ruler Upgrade
+This version includes updates that upgrade CQF Ruler from 0.5.0 to 0.13.0.  This includes the addition of a new _cqfruler-assets_ folder, which contains two _H2_ database subfolders, one for 0.5.0 and one for 0.13.0 (the versions of H2 databases used by these versions of CQF Ruler are incompatible).  Additionally, the _docker-compose.override.yml_ file now references CQF Ruler 0.13.0.
 
 ### Processing order of incoming BP Observations has changed
 In `BaseVendorTransformer` the processing order of _Observation_ resources has been modified in _transformIncomingBloodPressureReadings_.  Previously, an _Observation_ was checked for _Codings_ in the following order:
