@@ -1,4 +1,4 @@
-# Version 1.15.0
+# Version 1.16.0
 
 ## Summary of Changes
 * [#245](https://github.com/OHSUCMP/coach/issues/245) integrate HealtheLife Framework to launch COACH as a Cerner/Oracle pagelet
