@@ -1,7 +1,7 @@
-# Version 1.16.0
+# Version 1.15.1
 
 ## Summary of Changes
-* [#245](https://github.com/OHSUCMP/coach/issues/245) integrate HealtheLife Framework to launch COACH as a Cerner/Oracle pagelet
+* [#246](https://github.com/OHSUCMP/coach/issues/246) augment COACH to handle contained Medication resources within MedicationRequest
 
 ## Testing Instructions
 
