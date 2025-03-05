@@ -12,6 +12,7 @@
 
 ## Developer Notes
 - created new `OracleVendorTransformer` class to handle specialness associated with sending resources back to Oracle
+- JWKS endpoint has changed; it now conforms to established convention, available at _/.well-known/jwks.json_.
 
 ### Properties File Changes
 
