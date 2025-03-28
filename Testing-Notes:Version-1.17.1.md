@@ -1,4 +1,4 @@
-# Version 1.18.0
+# Version 1.17.1
 
 ## Summary of Changes
 * [#266](https://github.com/OHSUCMP/coach/issues/266) update BP source logic to consider component codings if panel and no top-level codings match
