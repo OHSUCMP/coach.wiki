@@ -4,6 +4,7 @@
 * [#266](https://github.com/OHSUCMP/coach/issues/266) update BP source logic to consider component codings if panel and no top-level codings match
 * [#267](https://github.com/OHSUCMP/coach/issues/267) fix /side-effects link
 * [#268](https://github.com/OHSUCMP/coach/issues/268) add "active" flag to clinic_contact table
+* [#274](https://github.com/OHSUCMP/coach/issues/274) MU tobacco use Observation resource not triggering recommendation due to missing "Packs/Day" unit of measurement
 
 ## Testing Instructions
 
