@@ -3,8 +3,6 @@
 ## Summary of Changes
 * [#263](https://github.com/OHSUCMP/coach/issues/263) Augment COACH to handle additional resources indicating alcohol use
 
-resolve POC alcohol/tobacco issues
-
 ## Testing Instructions
 
 ### Sandbox 
