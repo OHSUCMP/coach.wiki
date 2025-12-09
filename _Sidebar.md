@@ -1,6 +1,7 @@
 * [COACH Resources, FHIR Queries, Codings, and Filters](./Resources,-FHIR-Queries,-Codings,-and-Filters)
 * [Developer Release Procedure](./Developer-Release-Procedure)
 * [Testing Notes](./Testing-Notes)
+    * [Version 1.20.0](./Testing-Notes%3AVersion-1.20.0)
     * [Version 1.19.0](./Testing-Notes%3AVersion-1.19.0)
     * [Version 1.18.2](./Testing-Notes%3AVersion-1.18.2)
     * [Version 1.18.1](./Testing-Notes%3AVersion-1.18.1)
